@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apology ni Bush sa baby n'ya</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="sorry-card" id="mainCard">
+        <div class="card-emoji">🥺</div>
+        <h1 class="card-title">Sorry baby ko</h1>
+        <div class="divider"></div>
+        <p class="card-message">
+          Sorry baby if hindi agad ako nagreresponse sa mga messsages mo po yk minsan wala na po ako maireply ganon, minsan busy talaga po pero ayun pasensya kana po, pero hindi magbabago pagmamahal ko sa'yo po, at ayun you noticed na late ako mag reply lately syempre dapat alam ko na po gagawin ko sa susunod pasensa kana po talaga bebe. Mahal na mahal ko ikaw palagi, I love youuuu!!
+        </p>
+        
+        <p class="card-question">Can we bati na po? 🥺</p>
+        
+        <div class="btn-container">
+            <a href="#successCard" class="btn btn-yes">Yes naman baby ko</a>
+            <button class="btn btn-no" id="noBtn" onmouseover="dodge()" onclick="dodge()">Hindi</button>
+        </div>
+
+        <p class="card-signature">Love ka ni Singko</p>
+    </div>
+
+    <div class="sorry-card success-card" id="successCard">
+        <div class="card-emoji">💖</div>
+        <h1 class="card-title">Thank You bebeeee!!</h1>
+        <div class="divider"></div>
+        <p class="card-message">
+            Thank you po kasi bati na tayo, at dahil dyaaan tara na po magbebetime sa tiktok bebe, sesendan ko ikaaaaaw ng mga vids na nakakatawa at mga hehe alam mo na, ayun thank youuu po ulit bebe. I love youuu!!
+        </p>
+        <p class="card-signature">Yaaaaayyyyy!</p>
+        <a href="#" class="btn-reset">Reset</a>
+    </div>
+
+    <script>
+        function dodge() {
+            const btn = document.getElementById('noBtn');
+            btn.style.position = 'fixed';
+            
+            const maxX = window.innerWidth - btn.offsetWidth - 20;
+            const maxY = window.innerHeight - btn.offsetHeight - 20;
+            
+            const randomX = Math.max(10, Math.floor(Math.random() * maxX));
+            const randomY = Math.max(10, Math.floor(Math.random() * maxY));
+            
+            btn.style.left = randomX + 'px';
+            btn.style.top = randomY + 'px';
+        }
+    </script>
+
+</body>
+</html>
